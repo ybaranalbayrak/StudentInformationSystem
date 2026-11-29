@@ -34,17 +34,17 @@ I made it as a school project with C# and Windows Forms. The data is saved in a 
 
 ## Screenshots
 
-###Students Tab
-![Students tab](screenshots/students.png)
+### Students Tab
+![Students tab](students.png)
 
 ### Courses Tab
-![Courses tab](screenshots/courses.png)
+![Courses tab](courses.png)
 
 ### Enrollment Tab
-![Enrollment tab](screenshots/enrollment.png)
+![Enrollment tab](enrollment.png)
 
 ### Reports Tab
-![Reports tab](screenshots/reports.png)
+![Reports tab](reports.png)
 
 ## Technologies
 
@@ -100,7 +100,7 @@ Students (1) ----< Enrollments >---- (1) Courses
 
 ## AI assistance
 
-I used an AI assistant  while I was making this project.
+I used an AI assistant while I was making this project.
 It helped me plan the steps, write the code, and fix errors.
 
 
