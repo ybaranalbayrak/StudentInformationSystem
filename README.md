@@ -3,7 +3,7 @@
 A desktop program for managing students, courses, and course enrollments.
 I made it as a school project with C# and Windows Forms. The data is saved in a SQL Server database.
 
-![Students tab](screenshots/students.png)
+
 
 ## What can the program do?
 
@@ -34,13 +34,16 @@ I made it as a school project with C# and Windows Forms. The data is saved in a 
 
 ## Screenshots
 
-### Courses
+###Students Tab
+![Students tab](screenshots/students.png)
+
+### Courses Tab
 ![Courses tab](screenshots/courses.png)
 
-### Enrollment
+### Enrollment Tab
 ![Enrollment tab](screenshots/enrollment.png)
 
-### Reports
+### Reports Tab
 ![Reports tab](screenshots/reports.png)
 
 ## Technologies
@@ -97,13 +100,9 @@ Students (1) ----< Enrollments >---- (1) Courses
 
 ## AI assistance
 
-I used an AI assistant (Claude, made by Anthropic) while I was making this project.
+I used an AI assistant  while I was making this project.
 It helped me plan the steps, write the code, and fix errors.
 
-I decided what the program should do and chose the design and the colors.
-I also chose some extra features, for example the phone and e-mail check,
-the total credits, and the Enter key. We worked step by step, and I ran and tested
-every part of the program myself.
 
 ## Notes
 
