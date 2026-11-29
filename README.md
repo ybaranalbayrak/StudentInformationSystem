@@ -104,7 +104,4 @@ I used an AI assistant  while I was making this project.
 It helped me plan the steps, write the code, and fix errors.
 
 
-## Notes
 
-- All names and numbers in the sample data are made up.
-- The user interface is in English.
